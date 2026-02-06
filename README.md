@@ -47,5 +47,6 @@ Hardware layer:
 - WS2812 timing is generated using a hardware timer with dynamically calculated period
 - PWM duty cycles are adjusted at runtime to match WS2812 protocol requirements
 - All animations are time-based and non-blocking
+- In `docs/videos` you can find **demo video**
 - User-created modules are located in the `/User` directory
 
